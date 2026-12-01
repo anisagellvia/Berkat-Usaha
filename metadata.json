@@ -1,0 +1,8 @@
+{
+  "name": "Berkat Usaha — Simulasi Animasi Website Khas Minangkabau",
+  "description": "Simulasi website interaktif Berkat Usaha (oleh-oleh dan camilan khas Minangkabau) lengkap dengan animasi web dan kode siap pakai untuk proyek PHP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
